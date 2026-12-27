@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en" data-mood="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rana Sohel — Growth Marketing Strategist &amp; Deputy Manager at YoSuite</title>
+  <meta name="description" content="Rana Sohel is a Growth Marketing Strategist and Deputy Manager at YoSuite in Dhaka, Bangladesh, with 7+ years helping SaaS, WordPress, and eCommerce brands scale through performance marketing, SEO, CRO, and GTM strategy." />
+  <meta name="author" content="Rana Sohel" />
+  <meta name="theme-color" content="#100B1D" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rana Sohel — Growth Marketing Strategist" />
+  <meta property="og:description" content="Most SaaS and eCommerce brands have the traffic. They don't have the system to turn it into revenue. I fix that." />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rana Sohel — Growth Marketing Strategist" />
+  <meta name="twitter:description" content="Growth Marketing Strategist with 7+ years scaling SaaS, WordPress, and eCommerce revenue through performance marketing, SEO, CRO, and GTM systems." />
+  <meta name="twitter:image" content="assets/images/profile.jpg" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF71CE'/%3E%3Cstop offset='50%25' stop-color='%23B967FF'/%3E%3Cstop offset='100%25' stop-color='%2301CDFE'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23100B1D'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='%23F7F2FF'%3ERS%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Vaporwave Atmosphere -->
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="sky-horizon" id="sky-horizon"></div>
+    <canvas class="sky-canvas" id="sky-canvas"></canvas>
+
+    <!-- Stylized Vaporwave Sun -->
+    <div class="celestial-sun" id="celestial-sun">
+      <div class="sun-halo"></div>
+      <div class="sun-disc">
+        <div class="sun-stripes"></div>
+      </div>
+    </div>
+
+    <!-- Stylized Luminous Moon -->
+    <div class="celestial-moon" id="celestial-moon">
+      <div class="moon-halo"></div>
+      <div class="moon-disc">
+        <span class="moon-crater c1"></span>
+        <span class="moon-crater c2"></span>
+        <span class="moon-crater c3"></span>
+        <span class="moon-shadow"></span>
+      </div>
+    </div>
+
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="glass-backdrop" aria-hidden="true"></div>
+    <div class="retro-grid"></div>
+  </div>
+
+  <!-- Sticky Floating Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand-mark" href="#home" aria-label="Rana Sohel — Home">
+        <span class="brand-monogram" aria-hidden="true">RS</span>
+        <span class="brand-name">Rana Sohel</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#expertise">Expertise</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#impact">Impact</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="time-control-wrap" id="time-control-wrap">
+          <button
+            type="button"
+            class="time-toggle"
+            id="time-toggle"
+            aria-label="Open GMT+6 day and night time controller"
+            aria-expanded="false"
+            aria-controls="time-popover"
+          >
+            <span class="time-icon" id="time-icon" aria-hidden="true"></span>
+            <span class="time-readout" id="nav-time-readout">--:--</span>
+            <span class="time-mood-label" id="nav-mood-label">Night</span>
+            <span class="time-mode-dot is-live" id="time-mode-dot" aria-hidden="true"></span>
+          </button>
+
+          <!-- Interactive GMT+6 Time Simulator Popover -->
+          <div class="time-popover" id="time-popover" role="dialog" aria-label="Time of day mode simulator" hidden>
+            <div class="time-popover-head">
+              <div>
+                <p class="time-popover-title">Atmosphere Clock</p>
+                <p class="time-popover-sub">Dhaka &middot; GMT+6</p>
+              </div>
+              <span class="time-status-badge is-live" id="time-status-badge">LIVE</span>
+            </div>
+
+            <div class="time-display-box">
+              <span class="time-big-clock" id="popover-clock">--:--</span>
+              <span class="time-period-pill" id="popover-period">Night Mode</span>
+            </div>
+
+            <div class="time-slider-wrap">
+              <label for="time-slider" class="time-slider-label">
+                <span>Preview any time (24h)</span>
+                <span class="mono-dim" id="slider-hour-label">00:00</span>
+              </label>
+              <input
+                type="range"
+                id="time-slider"
+                class="time-slider"
+                min="0"
+                max="1439"
+                step="15"
+                value="1380"
+                aria-label="Scrub time of day from 00:00 to 23:45 GMT+6"
+              />
+              <div class="time-slider-ticks" aria-hidden="true">
+                <span>00:00</span>
+                <span>06:00</span>
+                <span>12:00</span>
+                <span>18:00</span>
+                <span>24:00</span>
+              </div>
+            </div>
+
+            <div class="time-presets" role="group" aria-label="Time of day presets">
+              <button type="button" class="preset-btn" data-minutes="540" data-mood-target="morning">
+                <span>Morning</span>
+                <small>09:00</small>
+              </button>
+              <button type="button" class="preset-btn" data-minutes="1080" data-mood-target="evening">
+                <span>Evening</span>
+                <small>18:00</small>
+              </button>
+              <button type="button" class="preset-btn" data-minutes="1380" data-mood-target="night">
+                <span>Night</span>
+                <small>23:00</small>
+              </button>
+            </div>
+
+            <p class="time-schedule-note">
+              06:00&ndash;16:59 Morning &middot; 17:00&ndash;19:59 Evening &middot; 20:00&ndash;05:59 Night
+            </p>
+
+            <button type="button" class="time-reset-btn" id="time-reset-btn">
+              Sync to Live GMT+6 Time
+            </button>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link is-active" href="#home">Home</a></li>
+          <li><a class="mobile-nav-link" href="#about">About</a></li>
+          <li><a class="mobile-nav-link" href="#expertise">Expertise</a></li>
+          <li><a class="mobile-nav-link" href="#experience">Experience</a></li>
+          <li><a class="mobile-nav-link" href="#impact">Impact</a></li>
+          <li><a class="mobile-nav-link" href="#education">Education</a></li>
+          <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a class="btn btn-primary btn-sm" href="assets/cv.pdf" download="Rana-Sohel-CV.pdf">Download CV</a>
+        <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/mohammad-sohel-rana0112/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-wrapper">
+
+    <!-- ==========================================
+         SECTION 01 — HERO / PERSONAL IDENTITY
+         ========================================== -->
+    <section id="home" class="section hero-section" aria-label="Introduction">
+      <div class="bento-grid hero-bento">
+
+        <!-- Main Intro Bento Card -->
+        <article class="bento-card hero-intro-card span-8 reveal" style="--delay: 0ms;">
+          <div class="card-glow-line" aria-hidden="true"></div>
+          <div class="hero-top-meta">
+            <span class="mono-kicker">
+              <span class="kicker-dot" aria-hidden="true"></span>
+              SYS // 01 &mdash; IDENTITY
+            </span>
+            <span class="designation-pill">Deputy Manager &bull; YoSuite</span>
+          </div>
+
+          <p class="hero-name-tag">Rana Sohel</p>
+          <h1 class="hero-headline">
+            I Build <span class="gradient-text">Growth Systems</span> That Turn Traffic Into Revenue.
+          </h1>
+          <p class="hero-subcopy">
+            Growth marketing strategist with 7+ years of experience helping SaaS, WordPress, and eCommerce businesses scale through performance marketing, SEO, conversion optimization, and go-to-market strategy.
+          </p>
+
+          <p class="hero-role-line">
+            Deputy Manager <span aria-hidden="true">|</span> Growth Marketing <span aria-hidden="true">|</span> SaaS &amp; eCommerce
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#impact">
+              <span>Explore My Work</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Let's Connect</a>
+            <a class="btn btn-ghost" href="assets/cv.pdf" download="Rana-Sohel-CV.pdf">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <!-- Minimal Geometric Artwork -->
+          <svg class="hero-geo-art" viewBox="0 0 280 120" fill="none" aria-hidden="true">
+            <path d="M0 95 Q 45 72, 85 80 T 165 48 T 235 28 T 280 14" stroke="url(#heroWave)" stroke-width="2" opacity="0.65"/>
+            <path d="M0 110 Q 55 88, 105 92 T 185 62 T 245 45 T 280 34" stroke="url(#heroWave2)" stroke-width="1.2" opacity="0.35" stroke-dasharray="4 4"/>
+            <circle cx="85" cy="80" r="3" fill="#FF71CE"/>
+            <circle cx="165" cy="48" r="3" fill="#B967FF"/>
+            <circle cx="235" cy="28" r="4" fill="#01CDFE"/>
+            <defs>
+              <linearGradient id="heroWave" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF71CE" stop-opacity="0.2"/>
+                <stop offset="0.5" stop-color="#B967FF"/>
+                <stop offset="1" stop-color="#01CDFE"/>
+              </linearGradient>
+              <linearGradient id="heroWave2" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#01CDFE" stop-opacity="0.1"/>
+                <stop offset="1" stop-color="#FF71CE"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </article>
+
+        <!-- Portrait Bento Card -->
+        <aside class="bento-card hero-portrait-card span-4 reveal" style="--delay: 90ms;">
+          <div class="portrait-frame">
+            <img
+              src="assets/images/profile.jpg"
+              alt="Portrait of Rana Sohel, Growth Marketing Strategist and Deputy Manager at YoSuite"
+              class="portrait-img"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <div class="portrait-vignette" aria-hidden="true"></div>
+            <div class="portrait-corners" aria-hidden="true">
+              <span class="corner tl"></span>
+              <span class="corner tr"></span>
+              <span class="corner bl"></span>
+              <span class="corner br"></span>
+            </div>
+            <div class="portrait-caption">
+              <div>
+                <p class="portrait-name">Rana Sohel</p>
+                <p class="portrait-loc">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Dhaka, Bangladesh
+                </p>
+              </div>
+              <span class="portrait-tag">BD / USA</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Decorative Status & Quick Connect Card -->
+        <article class="bento-card hero-status-card span-4 reveal" style="--delay: 160ms;">
+          <div class="status-badge">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>Growth-focused. System-driven.</span>
+          </div>
+          <p class="status-meta">Location &amp; Channels</p>
+          <p class="status-location">Dhaka, Bangladesh &middot; Global SaaS &amp; eCom</p>
+          <div class="hero-social-row">
+            <a class="social-chip" href="https://www.linkedin.com/in/mohammad-sohel-rana0112/" target="_blank" rel="noopener noreferrer" aria-label="Rana Sohel on LinkedIn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="social-chip" href="mailto:sohel.xpeedstudio@gmail.com" aria-label="Email Rana Sohel">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Positioning Statement Bento Card -->
+        <article class="bento-card hero-quote-card span-8 reveal" style="--delay: 220ms;">
+          <span class="mono-kicker">POSITIONING THESIS</span>
+          <blockquote class="hero-thesis">
+            &ldquo;Most SaaS and eCommerce brands have the traffic. They don&rsquo;t have the system to turn it into revenue. <span class="accent-cyan">I fix that.</span>&rdquo;
+          </blockquote>
+          <p class="hero-thesis-note">
+            Connecting acquisition, conversion architecture, and cross-functional execution for measurable business ROI.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 02 — PERFORMANCE SNAPSHOT
+         ========================================== -->
+    <section id="snapshot" class="section" aria-labelledby="snapshot-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-kicker">SYS // 02 &mdash; TELEMETRY</span>
+          <h2 id="snapshot-heading" class="section-title">Performance Snapshot</h2>
+        </div>
+        <p class="section-note">
+          <span class="note-badge">CAREER HIGHLIGHTS</span>
+          Aggregated milestones across roles and markets &mdash; not results from a single company or campaign.
+        </p>
+      </div>
+
+      <div class="bento-grid snapshot-bento">
+        <article class="bento-card metric-card metric-featured span-6 reveal" style="--delay: 0ms;">
+          <div class="metric-top">
+            <span class="metric-index">01</span>
+            <span class="metric-tag">BD &amp; USA</span>
+          </div>
+          <p
+            class="metric-value gradient-text"
+            data-count="100"
+            data-suffix="+"
+            aria-label="100 plus Brand Collaborations"
+          >100+</p>
+          <h3 class="metric-label">Brand Collaborations</h3>
+          <p class="metric-desc">Cross-market strategic partnerships and campaign leadership spanning agencies, SaaS, and consumer brands.</p>
+        </article>
+
+        <article class="bento-card metric-card metric-featured span-6 reveal" style="--delay: 70ms;">
+          <div class="metric-top">
+            <span class="metric-index">02</span>
+            <span class="metric-tag">PAID MEDIA</span>
+          </div>
+          <p
+            class="metric-value gradient-text-cyan"
+            data-count="1"
+            data-prefix="$"
+            data-suffix="M+"
+            aria-label="Over 1 million dollars Advertising Spend Managed"
+          >$1M+</p>
+          <h3 class="metric-label">Advertising Spend Managed</h3>
+          <p class="metric-desc">Cumulative paid media investment across Meta, Google, and programmatic acquisition channels.</p>
+        </article>
+
+        <article class="bento-card metric-card span-4 reveal" style="--delay: 140ms;">
+          <div class="metric-top">
+            <span class="metric-index">03</span>
+            <span class="metric-tag">ECOMMERCE</span>
+          </div>
+          <p
+            class="metric-value"
+            data-count="50"
+            data-suffix="%"
+            aria-label="Up to 50 percent eCommerce Sales Growth"
+          >50%</p>
+          <h3 class="metric-label">eCommerce Sales Growth</h3>
+          <p class="metric-desc">Up to 50% revenue uplift delivered across eCommerce growth initiatives.</p>
+        </article>
+
+        <article class="bento-card metric-card span-4 reveal" style="--delay: 200ms;">
+          <div class="metric-top">
+            <span class="metric-index">04</span>
+            <span class="metric-tag">CRO</span>
+          </div>
+          <p
+            class="metric-value"
+            data-count="20"
+            data-suffix="%"
+            aria-label="Up to 20 percent Conversion Rate Improvement"
+          >20%</p>
+          <h3 class="metric-label">Conversion Rate Improvement</h3>
+          <p class="metric-desc">Funnel, landing page, and A/B testing gains turning existing traffic into buyers.</p>
+        </article>
+
+        <article class="bento-card metric-card span-4 reveal" style="--delay: 260ms;">
+          <div class="metric-top">
+            <span class="metric-index">05</span>
+            <span class="metric-tag">EXPERIENCE</span>
+          </div>
+          <p
+            class="metric-value"
+            data-count="7"
+            data-suffix="+"
+            aria-label="7 plus Years of Experience"
+          >7+</p>
+          <h3 class="metric-label">Years of Experience</h3>
+          <p class="metric-desc">From hands-on execution to leading cross-functional growth and marketing teams.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 03 — ABOUT ME
+         ========================================== -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-kicker">SYS // 03 &mdash; PHILOSOPHY</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+      </div>
+
+      <div class="bento-grid about-bento">
+        <article class="bento-card about-narrative-card span-7 reveal" style="--delay: 0ms;">
+          <h3 class="about-headline">
+            Marketing is not just about traffic. <span class="gradient-text">It&rsquo;s about building the system behind growth.</span>
+          </h3>
+          <div class="about-copy">
+            <p>
+              I&rsquo;m Rana Sohel, a growth marketing professional with 7+ years of experience working at the intersection of growth strategy, performance marketing, SEO, and go-to-market execution.
+            </p>
+            <p>
+              Throughout my career, I&rsquo;ve collaborated with 100+ brands across Bangladesh and the USA, managed significant advertising investments, and helped businesses improve revenue and conversion performance.
+            </p>
+            <p>
+              My approach combines business strategy, data analysis, campaign execution, and cross-functional leadership.
+            </p>
+            <p>
+              I focus on creating scalable growth systems that connect acquisition, conversion, and revenue.
+            </p>
+          </div>
+          <div class="about-highlights-strip">
+            <span class="mini-pill">SaaS &amp; WordPress</span>
+            <span class="mini-pill">eCommerce</span>
+            <span class="mini-pill">USA &amp; Bangladesh</span>
+            <span class="mini-pill">Cross-Functional Leadership</span>
+          </div>
+        </article>
+
+        <div class="about-pillars span-5">
+          <article class="bento-card pillar-card reveal" style="--delay: 80ms;">
+            <div class="pillar-icon icon-purple" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">Growth Strategy</h3>
+              <p class="pillar-desc">Aligning positioning, go-to-market planning, and demand capture into a repeatable revenue engine.</p>
+            </div>
+          </article>
+
+          <article class="bento-card pillar-card reveal" style="--delay: 150ms;">
+            <div class="pillar-icon icon-pink" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">Performance Marketing</h3>
+              <p class="pillar-desc">Running disciplined Meta, Google, and programmatic campaigns built around measurable ROI and qualified pipeline.</p>
+            </div>
+          </article>
+
+          <article class="bento-card pillar-card reveal" style="--delay: 220ms;">
+            <div class="pillar-icon icon-cyan" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">Revenue Optimization</h3>
+              <p class="pillar-desc">Turning existing traffic into customers through funnel diagnostics, landing page optimization, and structured A/B testing.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 04 — EXPERTISE / SKILLS
+         ========================================== -->
+    <section id="expertise" class="section" aria-labelledby="expertise-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-kicker">SYS // 04 &mdash; CAPABILITIES</span>
+          <h2 id="expertise-heading" class="section-title">Expertise &amp; Toolkit</h2>
+        </div>
+        <p class="section-note">Core disciplines organized by growth function &mdash; no arbitrary percentage scores.</p>
+      </div>
+
+      <div class="bento-grid expertise-bento" id="expertise-grid">
+        <!-- Rendered by js/script.js -->
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 05 — PROFESSIONAL EXPERIENCE
+         ========================================== -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-kicker">SYS // 05 &mdash; TIMELINE</span>
+          <h2 id="experience-heading" class="section-title">Professional Experience</h2>
+        </div>
+        <div class="experience-controls" role="toolbar" aria-label="Filter experience">
+          <div class="filter-group" id="experience-filters">
+            <button type="button" class="filter-pill is-active" data-filter="all">All (10)</button>
+            <button type="button" class="filter-pill" data-filter="leadership">Leadership</button>
+            <button type="button" class="filter-pill" data-filter="growth">Growth &amp; Agency</button>
+          </div>
+          <button type="button" class="toggle-all-btn" id="toggle-all-exp">Expand All</button>
+        </div>
+      </div>
+
+      <div class="timeline-wrapper">
+        <div class="timeline-spine" aria-hidden="true"></div>
+        <div class="timeline-list" id="experience-list">
+          <!-- Rendered by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 06 — SELECTED IMPACT / CASE STUDIES
+         ========================================== -->
+    <section id="impact" class="section" aria-labelledby="impact-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-kicker">SYS // 06 &mdash; OUTCOMES</span>
+          <h2 id="impact-heading" class="section-title">Growth Stories &amp; Business Impact</h2>
+        </div>
+        <p class="section-note">
+          <span class="note-badge">VERIFIED HIGHLIGHTS</span>
+          Summarized career achievements without fabricated client names, revenue totals, or timelines.
+        </p>
+      </div>
+
+      <div class="bento-grid impact-bento">
+
+        <!-- 1. eCommerce Revenue Growth -->
+        <article class="bento-card impact-card span-7 reveal" style="--delay: 0ms;">
+          <div class="impact-head">
+            <span class="mono-kicker">IMPACT // 01</span>
+            <span class="impact-chip">eCommerce</span>
+          </div>
+          <div class="impact-main-row">
+            <div>
+              <h3 class="impact-title">eCommerce Revenue Growth</h3>
+              <p class="impact-stat gradient-text" data-count="50" data-prefix="+" data-suffix="%" aria-label="Plus 50 percent sales growth">+50%</p>
+              <p class="impact-stat-sub">Sales growth achieved</p>
+            </div>
+            <div class="impact-visual chart-wrap" aria-hidden="true">
+              <svg viewBox="0 0 260 110" class="impact-svg" fill="none">
+                <defs>
+                  <linearGradient id="ecomFill" x1="0" y1="0" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FF71CE" stop-opacity="0.32"/>
+                    <stop offset="1" stop-color="#100B1D" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="ecomStroke" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#B967FF"/>
+                    <stop offset="1" stop-color="#FF71CE"/>
+                  </linearGradient>
+                </defs>
+                <line x1="0" y1="25" x2="260" y2="25" stroke="rgba(200,162,255,0.08)" stroke-dasharray="3 4"/>
+                <line x1="0" y1="60" x2="260" y2="60" stroke="rgba(200,162,255,0.08)" stroke-dasharray="3 4"/>
+                <line x1="0" y1="95" x2="260" y2="95" stroke="rgba(200,162,255,0.14)"/>
+                <path class="draw-area" d="M8 92 L58 84 L106 72 L152 54 L204 38 L252 18 L252 95 L8 95 Z" fill="url(#ecomFill)"/>
+                <path class="draw-line" d="M8 92 L58 84 L106 72 L152 54 L204 38 L252 18" stroke="url(#ecomStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle class="draw-dot" cx="252" cy="18" r="4.5" fill="#FF71CE"/>
+              </svg>
+              <span class="visual-label">Directional uplift curve</span>
+            </div>
+          </div>
+          <ul class="impact-points">
+            <li>Up to 50% eCommerce sales growth</li>
+            <li>$4,000 monthly advertising budget optimization</li>
+            <li>Full-funnel campaign &amp; acquisition refinement</li>
+          </ul>
+        </article>
+
+        <!-- 2. Conversion Rate Optimization -->
+        <article class="bento-card impact-card span-5 reveal" style="--delay: 70ms;">
+          <div class="impact-head">
+            <span class="mono-kicker">IMPACT // 02</span>
+            <span class="impact-chip">CRO</span>
+          </div>
+          <div class="impact-ring-row">
+            <div class="ring-visual" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="ring-svg">
+                <defs>
+                  <linearGradient id="croGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#01CDFE"/>
+                    <stop offset="1" stop-color="#B967FF"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="60" cy="60" r="48" fill="none" stroke="rgba(200,162,255,0.14)" stroke-width="9"/>
+                <circle
+                  class="draw-ring"
+                  cx="60"
+                  cy="60"
+                  r="48"
+                  fill="none"
+                  stroke="url(#croGrad)"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                  stroke-dasharray="301.59"
+                  stroke-dashoffset="301.59"
+                  data-ring-percent="60"
+                  transform="rotate(-90 60 60)"
+                />
+              </svg>
+              <span class="ring-center" data-count="20" data-prefix="+" data-suffix="%" aria-label="Plus 20 percent conversion rate improvement">+20%</span>
+            </div>
+            <div>
+              <h3 class="impact-title">Conversion Rate Optimization</h3>
+              <p class="impact-stat-sub">Consistent lift across landing pages and buyer journeys.</p>
+            </div>
+          </div>
+          <ul class="impact-points">
+            <li>20% conversion rate improvement</li>
+            <li>Landing page &amp; customer journey optimization</li>
+            <li>Structured A/B testing discipline</li>
+          </ul>
+        </article>
+
+        <!-- 3. Brand Growth & Partnerships -->
+        <article class="bento-card impact-card span-4 reveal" style="--delay: 140ms;">
+          <div class="impact-head">
+            <span class="mono-kicker">IMPACT // 03</span>
+            <span class="impact-chip">Ecosystem</span>
+          </div>
+          <h3 class="impact-title">Brand Growth &amp; Partnerships</h3>
+          <p class="impact-stat gradient-text" data-count="100" data-suffix="+" aria-label="100 plus brand collaborations">100+</p>
+          <p class="impact-stat-sub">Brand collaborations across BD &amp; USA</p>
+          <div class="node-matrix" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <ul class="impact-points">
+            <li>100+ brand collaborations &amp; partnerships</li>
+            <li>Multi-brand campaign coordination</li>
+            <li>Performance-driven growth execution</li>
+          </ul>
+        </article>
+
+        <!-- 4. SEO & Organic Growth -->
+        <article class="bento-card impact-card span-4 reveal" style="--delay: 200ms;">
+          <div class="impact-head">
+            <span class="mono-kicker">IMPACT // 04</span>
+            <span class="impact-chip">Organic</span>
+          </div>
+          <h3 class="impact-title">SEO &amp; Organic Growth</h3>
+          <p class="impact-stat gradient-text-cyan" data-count="20" data-prefix="+" data-suffix="%" aria-label="Plus 20 percent organic search traffic increase">+20%</p>
+          <p class="impact-stat-sub">Organic search traffic increase</p>
+          <div class="mini-bars" aria-hidden="true">
+            <span class="bar" style="--h: 34%"></span>
+            <span class="bar" style="--h: 46%"></span>
+            <span class="bar" style="--h: 58%"></span>
+            <span class="bar" style="--h: 72%"></span>
+            <span class="bar" style="--h: 88%"></span>
+          </div>
+          <ul class="impact-points">
+            <li>20% organic traffic growth</li>
+            <li>On-page &amp; content SEO optimization</li>
+            <li>Search visibility improvements</li>
+          </ul>
+        </article>
+
+        <!-- 5. Paid Media Management -->
+        <article class="bento-card impact-card span-4 reveal" style="--delay: 260ms;">
+          <div class="impact-head">
+            <span class="mono-kicker">IMPACT // 05</span>
+            <span class="impact-chip">Acquisition</span>
+          </div>
+          <h3 class="impact-title">Paid Media Management</h3>
+          <p class="impact-stat" data-count="1" data-prefix="$" data-suffix="M+" aria-label="Over 1 million dollars cumulative advertising spend managed">$1M+</p>
+          <p class="impact-stat-sub">Cumulative ad spend managed</p>
+          <div class="channel-tags" aria-label="Advertising platforms">
+            <span class="channel-pill pill-pink">Meta Ads</span>
+            <span class="channel-pill pill-purple">Google Ads</span>
+            <span class="channel-pill pill-cyan">Programmatic</span>
+          </div>
+          <ul class="impact-points">
+            <li>$1M+ cumulative investment overseen</li>
+            <li>Cross-channel media allocation</li>
+            <li>Ongoing ROI &amp; efficiency optimization</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 07 — EDUCATION
+         ========================================== -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-kicker">SYS // 07 &mdash; CREDENTIALS</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+      </div>
+
+      <div class="bento-grid education-bento">
+        <article class="bento-card edu-card span-6 reveal" style="--delay: 0ms;">
+          <div class="edu-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="edu-body">
+            <span class="mono-date">FEB 2016 &mdash; MAY 2018</span>
+            <h3 class="edu-degree">Master&rsquo;s Degree, Marketing</h3>
+            <p class="edu-school">University of Liberal Arts Bangladesh</p>
+          </div>
+        </article>
+
+        <article class="bento-card edu-card span-6 reveal" style="--delay: 90ms;">
+          <div class="edu-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          </div>
+          <div class="edu-body">
+            <span class="mono-date">JUL 2009 &mdash; 2015</span>
+            <h3 class="edu-degree">Bachelor of Business Administration (BBA), Marketing</h3>
+            <p class="edu-school">Tejgaon College</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 08 — CERTIFICATIONS
+         ========================================== -->
+    <section id="certifications" class="section" aria-labelledby="certifications-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-kicker">SYS // 08 &mdash; LEARNING</span>
+          <h2 id="certifications-heading" class="section-title">Certifications</h2>
+        </div>
+      </div>
+
+      <div class="bento-grid cert-bento" id="certifications-grid">
+        <!-- Rendered by js/script.js -->
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 09 — CONTACT
+         ========================================== -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="bento-grid contact-bento">
+
+        <article class="bento-card contact-hero-card span-7 reveal" style="--delay: 0ms;">
+          <span class="mono-kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            SYS // 09 &mdash; CONNECT
+          </span>
+          <h2 id="contact-heading" class="contact-headline">
+            Let&rsquo;s Build Something <span class="gradient-text">That Grows.</span>
+          </h2>
+          <p class="contact-subcopy">
+            Have a growth challenge, a marketing opportunity, or a business that needs a better acquisition system? Let&rsquo;s talk.
+          </p>
+          <div class="contact-cta-group">
+            <a class="btn btn-primary" href="mailto:sohel.xpeedstudio@gmail.com?subject=Growth%20Marketing%20Inquiry">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Start a Conversation</span>
+            </a>
+            <span class="location-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Dhaka, Bangladesh
+            </span>
+          </div>
+        </article>
+
+        <div class="contact-channels span-5">
+          <div class="bento-card channel-card reveal" style="--delay: 80ms;">
+            <a class="channel-main" href="mailto:sohel.xpeedstudio@gmail.com">
+              <span class="channel-label">EMAIL</span>
+              <span class="channel-value">sohel.xpeedstudio@gmail.com</span>
+            </a>
+            <button type="button" class="copy-btn" data-copy="sohel.xpeedstudio@gmail.com" aria-label="Copy email address">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <div class="bento-card channel-card reveal" style="--delay: 140ms;">
+            <a class="channel-main" href="tel:+8801686196903">
+              <span class="channel-label">PHONE</span>
+              <span class="channel-value">+8801686196903</span>
+            </a>
+            <button type="button" class="copy-btn" data-copy="+8801686196903" aria-label="Copy phone number">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <a class="bento-card channel-card channel-link-card reveal" style="--delay: 200ms;" href="https://www.linkedin.com/in/mohammad-sohel-rana0112/" target="_blank" rel="noopener noreferrer">
+            <div class="channel-main">
+              <span class="channel-label">LINKEDIN</span>
+              <span class="channel-value">in/mohammad-sohel-rana0112</span>
+            </div>
+            <span class="channel-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       SECTION 10 — FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Rana Sohel</p>
+        <p class="footer-role">Growth Marketing Strategist</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/mohammad-sohel-rana0112/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:sohel.xpeedstudio@gmail.com">Email</a>
+        <a href="assets/cv.pdf" download="Rana-Sohel-CV.pdf">Download CV</a>
+      </div>
+
+      <div class="footer-right">
+        <p class="footer-copy">&copy; <span id="copyright-year">2026</span> Rana Sohel</p>
+        <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+          <span>Top</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
